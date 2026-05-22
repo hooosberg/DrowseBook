@@ -22,7 +22,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/platform-iOS%2017+-444.svg" alt="iOS 17+">
   <img src="https://img.shields.io/badge/device-iPhone-555.svg" alt="iPhone">
-  <img src="https://img.shields.io/badge/status-%E5%8D%B3%E5%B0%87%E4%B8%8A%E6%9E%B6-orange.svg" alt="即將上架">
+  <img src="https://img.shields.io/badge/status-%E5%B7%B2%E4%B8%8A%E6%9E%B6-43a047.svg" alt="已上架">
   <br>
   <img src="https://img.shields.io/badge/formats-EPUB%20%C2%B7%20PDF%20%C2%B7%20TXT%20%C2%B7%20MOBI%20%C2%B7%20AZW3-43a047.svg" alt="5 種格式">
   <img src="https://img.shields.io/badge/UI-4%20%E7%A8%AE%E8%AA%9E%E8%A8%80-43a047.svg" alt="4 種語言">
