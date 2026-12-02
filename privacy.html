@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Privacy Policy — Drowsebook (入梦书)</title>
-  <meta name="description" content="Drowsebook (入梦书) iOS app privacy policy. The app collects no personal data, contacts no external server by default, and stores everything on-device.">
+  <meta name="description" content="Drowsebook (入梦书) iOS app privacy policy. On-device AI neural voices (Kokoro-82M CoreML), zero cloud AI APIs, collects no personal data, and stores everything on-device.">
   <link rel="stylesheet" href="./styles.css">
   <link rel="icon" type="image/png" sizes="32x32" href="./icons/app-icon-32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="./icons/app-icon-180.png">
@@ -23,12 +23,14 @@
 <div class="legal-page">
   <a href="./" class="back-link">← Back to home</a>
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: May 12, 2026</p>
+  <p class="updated">Last updated: December 2, 2026</p>
 
   <p>Drowsebook (入梦书) — hereafter "the App" or "we" — is an iPhone
   application for reading your own books (EPUB, PDF, TXT, MOBI, AZW3) and
-  listening to them with Apple's built-in system voices. This policy
-  describes how the App handles your data, and addresses every disclosure
+  listening to them with bundled on-device neural AI voices (Kokoro-82M
+  v1.0 via CoreML) as well as Apple's built-in system voices. This policy
+  describes how the App handles your data, details our on-device AI voice
+  architecture and compliance disclosures, and addresses every disclosure
   required by Apple's <a href="https://developer.apple.com/app-store/app-privacy-details/">App
   Privacy Details</a> ("Privacy Nutrition Labels") framework.</p>
 
@@ -36,15 +38,50 @@
   <ul>
     <li><strong>The App collects nothing.</strong> No personal identifiers,
         no user content, no usage data, no diagnostics, no financial data.</li>
+    <li><strong>100% on-device AI — zero cloud AI APIs.</strong> Both our
+        bundled neural AI voices (Kokoro-82M v1.0 on Apple Neural Engine)
+        and Apple system voices synthesize audio strictly inside your iPhone.
+        Book text and audio are <strong>never</strong> sent to any external
+        AI service or server.</li>
     <li><strong>The App contacts no external server.</strong> There are no
-        network requests for content, no analytics SDKs, no third-party
-        trackers, and no ad networks. (The only network traffic is Apple's
-        own StoreKit verification of in-app purchases.)</li>
+        network requests for reading or listening, no analytics SDKs, no
+        third-party trackers, and no ad networks. (The only network traffic
+        is Apple's own StoreKit 2 verification of in-app purchases.)</li>
     <li><strong>Your books stay on your device.</strong> Imported files,
-        reading progress, bookmarks, chapter outlines, and reader
-        preferences live only inside the App's sandbox on your iPhone.
-        Book content is <strong>never</strong> uploaded to iCloud or to any
-        other server.</li>
+        reading progress, bookmarks, per-book soundscapes, chapter outlines,
+        and reader preferences live only inside the App's sandbox on your
+        iPhone. Book content is <strong>never</strong> uploaded to iCloud or
+        to any other server.</li>
+  </ul>
+
+  <h2>On-device AI voice &amp; compliance</h2>
+  <ul>
+    <li><strong>Local neural speech engine:</strong> Drowsebook bundles the
+        open-source <strong>Kokoro-82M v1.0</strong> neural text-to-speech
+        model (Apache License 2.0), executed locally on your device via
+        <strong>FluidAudio</strong> (Apache License 2.0) and Apple's
+        <strong>CoreML / Apple Neural Engine</strong>, together with
+        <strong>Jieba</strong> (MIT License) for offline Chinese word
+        segmentation. For additional languages or voices, you can also use
+        Apple's built-in <code>AVSpeechSynthesizer</code>.</li>
+    <li><strong>Zero cloud AI &amp; zero third-party AI data sharing
+        (Apple Guidelines 5.1.1 &amp; 5.1.2(i)):</strong> Text parsing and
+        speech synthesis happen entirely in local memory on your iPhone.
+        Drowsebook sends <strong>zero</strong> book text, voice audio, or
+        prompts to any third-party AI provider, never shares personal or
+        reading data with external AI APIs, and never uses your books to
+        train or fine-tune any AI model.</li>
+    <li><strong>Synthetic speech transparency &amp; non-generative scope
+        (EU AI Act Art. 50):</strong> Voice narration produced by the
+        on-device neural engine is AI-synthesized speech read verbatim from
+        your own imported DRM-free books or bundled public-domain sample
+        books. The App contains <strong>no</strong> generative chatbot, LLM
+        writer, or AI summarizer, and does not generate, rewrite, or alter
+        book content.</li>
+    <li><strong>Offline open-source legal notices:</strong> Complete
+        Apache-2.0 and MIT license texts and attributions are shipped offline
+        inside the App under <em>Settings → About → Audio &amp; Book
+        Credits</em>.</li>
   </ul>
 
   <h2>Mapping to Apple's "App Privacy Details"</h2>
@@ -77,26 +114,23 @@
   <table>
     <tr><th>Item</th><th>Storage</th></tr>
     <tr><td>Imported book files (EPUB / PDF / TXT / MOBI / AZW3)</td><td>App sandbox <code>Documents/</code></td></tr>
-    <tr><td>Reading progress and last-opened book</td><td>SwiftData local database</td></tr>
-    <tr><td>Bookmarks and chapter-outline state</td><td>SwiftData local database</td></tr>
-    <tr><td>Reader theme, font, font-size preferences</td><td><code>UserDefaults</code></td></tr>
-    <tr><td>Selected TTS voice, sleep-timer duration, AirPods skip preference</td><td><code>UserDefaults</code></td></tr>
-    <tr><td>One-time-purchase entitlement (Drowsebook Buy Once / Supporter)</td><td>Apple StoreKit transaction record</td></tr>
+    <tr><td>Reading progress, last-opened book, and per-book soundscape settings</td><td>SwiftData local database / <code>UserDefaults</code></td></tr>
+    <tr><td>Bookmarks, PDF filter rules, and chapter-outline state</td><td>SwiftData local database</td></tr>
+    <tr><td>Reader theme, font, font-size, and app language preferences</td><td><code>UserDefaults</code></td></tr>
+    <tr><td>Selected on-device AI / system voice, sleep timer, and daily 15-minute free AI quota counter</td><td><code>UserDefaults</code> (local only)</td></tr>
+    <tr><td>One-time-purchase entitlement (Drowsebook Buy Once / Supporter)</td><td>Apple StoreKit 2 transaction record</td></tr>
   </table>
   <p>You can review the App's storage footprint at any time in
   <em>iOS Settings → General → iPhone Storage → Drowsebook</em>, or delete
   all local data by uninstalling the App.</p>
 
-  <h2>iCloud sync</h2>
-  <p>The App does <strong>not</strong> upload book files to iCloud.
-  Reading-position sync (just the cursor — chapter index, paragraph
-  offset, and an optional bookmark list) is an <strong>optional</strong>
-  feature, <strong>off by default</strong>. When you turn it on, the App
-  uses Apple's CloudKit <em>private</em> database (your own iCloud
-  account, end-to-end encrypted, unreadable by the developer); no book
-  text, no book file, no listening audio is ever transmitted. You can turn
-  it off again at any time in the App's settings, and your existing
-  on-device reading position is unaffected.</p>
+  <h2>No cloud sync or server storage</h2>
+  <p>The App does <strong>not</strong> operate a backend server and does
+  <strong>not</strong> upload book files, reading positions, bookmarks, or
+  synthesized audio to iCloud or any external cloud storage. Everything
+  remains exclusively inside the App's local sandbox on your iPhone.
+  Metadata export happens only if you explicitly choose to export a JSON
+  backup through the iOS share sheet.</p>
 
   <h2>System permissions</h2>
   <table>
@@ -107,9 +141,10 @@
     <tr><td>Contacts / Calendar / Reminders</td><td>No</td><td>—</td></tr>
     <tr><td>Photo Library</td><td>No</td><td>—</td></tr>
     <tr><td>Local Network / Bluetooth</td><td>No</td><td>—</td></tr>
-    <tr><td>Speech Synthesis (AVSpeechSynthesizer)</td><td>Used silently</td>
-        <td>Apple's on-device system voices speak the book text. Audio is
-            generated locally on your device; nothing is sent to a server.</td></tr>
+    <tr><td>On-Device Speech Synthesis (CoreML / Kokoro-82M &amp; AVSpeechSynthesizer)</td><td>Runs locally</td>
+        <td>Bundled Kokoro-82M v1.0 CoreML neural voices and Apple's built-in
+            system voices synthesize speech locally on your device. No book
+            text or audio is ever transmitted to any server or cloud AI API.</td></tr>
     <tr><td>Files / iCloud Drive picker</td><td>Only when you tap "Import"</td>
         <td>iOS shows the standard document picker so you can pick a book
             file. The App receives only the file you choose, copies it into
@@ -118,10 +153,11 @@
   </table>
 
   <h2>Third-party services and SDKs</h2>
-  <p>The App <strong>integrates no third-party</strong> analytics,
-  advertising, crash-reporting, authentication, or social-login SDK.
-  Specifically, none of the following are present in the App binary:</p>
+  <p>The App <strong>integrates no third-party</strong> cloud AI API,
+  analytics, advertising, crash-reporting, authentication, or social-login
+  SDK. Specifically, none of the following are present in the App binary:</p>
   <ul>
+    <li>Cloud AI APIs (OpenAI, Anthropic, Google Gemini, ElevenLabs, Azure Speech, etc.)</li>
     <li>Firebase / Google Analytics / Google AdMob</li>
     <li>Mixpanel / Amplitude / PostHog / Segment</li>
     <li>Sentry / Bugsnag / Crashlytics</li>
@@ -129,22 +165,29 @@
     <li>Facebook SDK / TikTok / AppLovin / Unity Ads / any ad network</li>
     <li>OneSignal / Pusher / Airship / any push-notification SDK</li>
   </ul>
-  <p>The App depends only on Apple system frameworks: SwiftUI, UIKit,
-  SwiftData, Foundation, PDFKit, AVFoundation (for AVSpeechSynthesizer),
-  StoreKit 2, and CloudKit (only when the user opts into reading-position
-  sync).</p>
+  <p>The App relies on Apple system frameworks (<code>SwiftUI</code>,
+  <code>UIKit</code>, <code>SwiftData</code>, <code>Foundation</code>,
+  <code>PDFKit</code>, <code>AVFoundation</code>, <code>CoreML</code>, and
+  <code>StoreKit 2</code>) plus bundled, strictly offline open-source
+  components (<strong>Kokoro-82M v1.0</strong> under Apache-2.0,
+  <strong>FluidAudio</strong> under Apache-2.0, and <strong>Jieba</strong>
+  under MIT) that make zero network connections and collect zero telemetry.</p>
 
   <h2>In-app purchases</h2>
-  <p>Drowsebook offers two non-consumable in-app purchases:
-  <strong>Drowsebook Buy Once</strong> unlocks the full app forever, and
-  <strong>Drowsebook Supporter</strong> is an optional supporter tier that
-  grants the same feature set with a thank-you note. Current prices are
-  shown on the App Store page in your local currency. Both are
-  Non-Consumable, both support Family Sharing, and neither is a
-  subscription. Apple handles the purchase transaction; we verify it
-  using StoreKit 2 on-device. No third-party purchase aggregator (e.g.
-  RevenueCat) is involved, and the App never sees your Apple ID, payment
-  method, or billing address.</p>
+  <p>All reading and sleep-listening tools (unlimited book imports, ambient
+  soundscapes, background music, sleep timer, PDF filtering, and Apple
+  system voices) are free to use, alongside a <strong>15-minute daily free
+  quota</strong> for bundled on-device neural AI voices (reset locally each
+  day). Drowsebook offers two non-consumable in-app purchases to unlock
+  unlimited daily on-device AI voice playback forever:
+  <strong>Drowsebook Buy Once</strong> and the optional
+  <strong>Drowsebook Supporter</strong> tier (same unlimited lifetime
+  access plus a thank-you badge). Current prices are shown on the App Store
+  page in your local currency. Both are Non-Consumable, both support Apple
+  Family Sharing, and neither is a subscription. Apple handles the purchase
+  transaction; we verify it using StoreKit 2 on-device. No third-party
+  purchase aggregator (e.g. RevenueCat) is involved, and the App never sees
+  your Apple ID, payment method, or billing address.</p>
 
   <h2>Imported books and DRM</h2>
   <p>You can only import DRM-free files. The App does not, and will not,

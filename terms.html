@@ -23,7 +23,7 @@
 <div class="legal-page">
   <a href="./" class="back-link">← Back to home</a>
   <h1>Terms of Service</h1>
-  <p class="updated">Effective: May 12, 2026</p>
+  <p class="updated">Effective: December 2, 2026</p>
 
   <h2>1. Acceptance</h2>
   <p>By downloading, installing, or using Drowsebook (入梦书, hereafter
@@ -34,14 +34,16 @@
   <h2>2. Description of service</h2>
   <p>Drowsebook is an iPhone application for reading and listening to
   books that you supply. It supports EPUB, PDF, TXT, MOBI, and AZW3 files
-  (DRM-free only), uses Apple's built-in system voices to read text aloud,
-  and provides a sleep timer, AirPods ±15-second skip, smart PDF
-  filtering, bookmarks, auto-resume, a chapter outline, themed
-  paginated layout, and a small bundled sample-book shelf
-  (<em>Meditations</em>, <em>銀河鉄道の夜</em>, and
-  <em>Alice's Adventures in Wonderland</em>, all in the public domain).
-  All features run locally on your device; the App does not depend on any
-  remote server.</p>
+  (DRM-free only), synthesizes speech 100% on-device using bundled neural
+  AI voices (Kokoro-82M v1.0 via CoreML) alongside Apple's built-in system
+  voices, and provides layered sleep soundscapes and soft background music,
+  a fade-out sleep timer, AirPods ±15-second skip, smart PDF filtering,
+  bookmarks, auto-resume, a chapter outline, themed paginated layout, and
+  a small bundled public-domain sample shelf (<em>The Happy Prince</em>,
+  <em>Meditations</em>, <em>銀河鉄道の夜</em>, and
+  <em>Alice's Adventures in Wonderland</em>). All reading, audio synthesis,
+  and playback run locally on your device; the App does not depend on any
+  remote server or cloud AI API.</p>
 
   <h2>3. Apple Standard EULA</h2>
   <p>Except where these Terms expressly say otherwise, the App is
@@ -90,16 +92,24 @@
   verifies nor warrants the legality of how you obtained an imported file
   — that responsibility rests with you.</p>
 
-  <h2>6. In-app purchases and pricing</h2>
-  <p>The App offers two non-consumable in-app purchases:</p>
+  <h2>6. Free tier, in-app purchases, and pricing</h2>
+  <p>All core reading and sleep-listening features — unlimited book imports
+  (EPUB, PDF, TXT, MOBI, AZW3), Apple system voices, layered sleep
+  soundscapes and background music, sleep timer, smart PDF filtering,
+  bookmarks, and reading themes — are available free of charge, together
+  with a <strong>15-minute daily free quota</strong> for bundled on-device
+  neural AI voices (reset locally each day).</p>
+  <p>The App offers two optional non-consumable in-app purchases to remove
+  the daily on-device AI voice time limit forever:</p>
   <ul>
-    <li><strong>Drowsebook Buy Once</strong> — unlocks the full App
-        forever, with Apple Family Sharing enabled. Current price is shown
-        on the App Store page in your local currency.</li>
+    <li><strong>Drowsebook Buy Once</strong> — unlocks unlimited daily
+        on-device AI voice playback forever, with Apple Family Sharing
+        enabled. Current price is shown on the App Store page in your local
+        currency.</li>
     <li><strong>Drowsebook Supporter</strong> — optional supporter tier
-        with the same feature set plus a thank-you note. Non-Consumable,
-        Family Sharing enabled. Current price is shown on the App Store
-        page in your local currency.</li>
+        with the same unlimited lifetime access plus a thank-you badge.
+        Non-Consumable, Family Sharing enabled. Current price is shown on
+        the App Store page in your local currency.</li>
   </ul>
   <p>Both purchases are <strong>non-subscription</strong>; there are no
   recurring charges, no auto-renewals, and no paywalled add-ons sold
@@ -112,15 +122,17 @@
   <h2>7. Your content</h2>
   <p>Books you import, bookmarks you create, and any other content you put
   into the App <strong>belong to you</strong>. We neither view nor are
-  able to view this content; it is stored only inside the App's sandbox on
-  your device (and optionally, for reading-position cursor only, in your
-  own private CloudKit container as described in the
-  <a href="./privacy.html">Privacy Policy</a>).</p>
+  able to view this content; it is stored exclusively inside the App's
+  sandbox on your device and is never uploaded to any cloud server or
+  third-party AI service as described in the
+  <a href="./privacy.html">Privacy Policy</a>.</p>
 
   <h2>8. Sample books</h2>
-  <p>The App ships with three sample books, each in the public domain in
+  <p>The App ships with four sample books, each in the public domain in
   every major jurisdiction:</p>
   <ul>
+    <li><em>The Happy Prince</em> — Oscar Wilde, 1888, public-domain
+        (Project Gutenberg #902).</li>
     <li><em>Meditations</em> (《沉思录》) — Marcus Aurelius, c. 180 CE,
         public-domain translation.</li>
     <li><em>銀河鉄道の夜</em> — Kenji Miyazawa, written 1924–1933,
@@ -131,14 +143,16 @@
   <p>These bundled files are provided as-is for your convenience. If you
   delete them, the App keeps working normally.</p>
 
-  <h2>9. Disclaimer of warranties</h2>
+  <h2>9. Disclaimer of warranties &amp; synthetic speech</h2>
   <p>The App is provided on an "AS IS" and "AS AVAILABLE" basis, without
   warranties of any kind, express or implied, including but not limited
   to warranties of merchantability, fitness for a particular purpose, or
-  non-infringement. The App's text-to-speech output is generated by
-  Apple's system voices; the developer makes no warranty about the
-  pronunciation, accuracy, or naturalness of any particular language,
-  voice, or passage.</p>
+  non-infringement. Text-to-speech playback is synthesized locally on your
+  device by bundled open-source neural AI voices (Kokoro-82M v1.0,
+  Apache-2.0) and Apple's built-in system voices, strictly reading verbatim
+  from your imported or bundled text without generating or rewriting
+  content. The developer makes no warranty about the pronunciation,
+  accuracy, or naturalness of any particular language, voice, or passage.</p>
 
   <h2>10. Limitation of liability</h2>
   <p>To the fullest extent permitted by law, the developer and its
