@@ -5,11 +5,14 @@
 <h1 align="center">Drowsebook 入梦书</h1>
 
 <p align="center">
-  <strong>Your own books, read to you. Then sleep.</strong>
+  <strong>Let gentle on-device AI voices read your own books to sleep — 100% offline.</strong>
   <br>
-  Local reading &amp; bedtime listening · EPUB · PDF · TXT · MOBI · AZW3 · 100% on-device
+  Local reading &amp; bedtime listening · Kokoro-82M CoreML · EPUB · PDF · TXT · MOBI · AZW3 · Zero cloud AI
   <br>
-  <a href="https://hooosberg.github.io/DrowseBook/">🌐 Official Website</a>
+  <a href="https://hooosberg.com/en/apps/drowsebook/">🌐 Official Product Page (hooosberg.com)</a> ·
+  <a href="https://apps.apple.com/us/app/drowsebook-read-aloud-ebooks/id6768475647">📱 App Store</a> ·
+  <a href="https://hooosberg.com/en/privacy/drowsebook/">🔒 Privacy Policy</a> ·
+  <a href="mailto:support@hooosberg.com">✉️ support@hooosberg.com</a>
 </p>
 
 <p align="center">
@@ -21,16 +24,16 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/platform-iOS%2017+-444.svg" alt="iOS 17+">
-  <img src="https://img.shields.io/badge/device-iPhone-555.svg" alt="iPhone">
-  <img src="https://img.shields.io/badge/status-Coming%20Soon-orange.svg" alt="Coming Soon">
+  <img src="https://img.shields.io/badge/device-iPhone%20%26%20iPhone%20Duo-555.svg" alt="iPhone and iPhone Duo">
+  <img src="https://img.shields.io/badge/App%20Store-Available-2e7d32.svg" alt="Available on App Store">
   <br>
   <img src="https://img.shields.io/badge/formats-EPUB%20%C2%B7%20PDF%20%C2%B7%20TXT%20%C2%B7%20MOBI%20%C2%B7%20AZW3-43a047.svg" alt="5 book formats">
-  <img src="https://img.shields.io/badge/UI%20languages-4-43a047.svg" alt="4 UI languages">
+  <img src="https://img.shields.io/badge/UI%20languages-12-43a047.svg" alt="12 UI languages">
   <img src="https://img.shields.io/badge/privacy-Data%20Not%20Collected-2e7d32.svg" alt="Data Not Collected">
 </p>
 
 <p align="center">
-  <a href="https://hooosberg.github.io/DrowseBook/">
+  <a href="https://hooosberg.com/en/apps/drowsebook/">
     <img src="posters/en/05-listening.png" alt="Drowsebook — listening view" width="300">
     <img src="posters/en/06-soundscape.png" alt="Drowsebook — soundscape view" width="300">
   </a>
